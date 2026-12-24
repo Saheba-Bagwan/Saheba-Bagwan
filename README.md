@@ -24,17 +24,31 @@
 
 I'm an Information Technology Engineering graduate passionate about **Cloud Computing, DevOps Engineering, Infrastructure Automation, and Linux Administration.**
 
-I enjoy building practical projects that demonstrate real-world engineering concepts, including containerization, CI/CD automation, cloud infrastructure, system monitoring, and deployment workflows.
-
-My goal is to develop reliable, scalable, secure, and automated infrastructure while continuously improving my engineering skills.
+I enjoy building practical projects that demonstrate real-world engineering concepts, including cloud infrastructure, containerization, CI/CD automation, application deployment, and system monitoring.
 
 - ☁️ Working with AWS cloud infrastructure and services.
-- 🐧 Practicing Linux administration and system troubleshooting.
-- 🐳 Building containerized applications using Docker and Docker Compose.
+- 🐧 Linux administration, Bash scripting, and troubleshooting.
+- 🐳 Containerizing applications using Docker and Docker Compose.
 - 🚀 Developing automated CI/CD pipelines using GitHub Actions.
-- 🔐 Working with DevSecOps fundamentals and vulnerability scanning.
-- 📊 Working with monitoring and observability concepts.
-- ⚙️ Building automation and infrastructure management solutions.
+- 🔐 Implementing security scanning and DevSecOps practices.
+- 📊 Working with monitoring and observability tools.
+- ⚙️ Building infrastructure automation solutions.
+
+---
+
+## 🧰 My Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,terraform,linux,ubuntu,bash,redhat,debian,windows,powershell,python,java&perline=15" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=github,git,githubactions,jenkins,nginx,ansible,prometheus,grafana,gitlab,postgres,mysql,mongodb,redis,sqlite,postman&perline=15" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,spring,flask,react,vscode,figma,notion&perline=15" />
+</p>
 
 ---
 
@@ -43,7 +57,7 @@ My goal is to develop reliable, scalable, secure, and automated infrastructure w
 | Project | Description | Technologies |
 |---|---|---|
 | [DevTrack – Full Stack CI/CD](https://github.com/Saheba-Bagwan/devtrack-fullstack-cicd) | Full-stack application with Docker containerization and automated CI/CD workflows. | Docker, GitHub Actions, Java, JavaScript, Nginx |
-| [NovaPay CI/CD Pipeline](https://github.com/Saheba-Bagwan/DOC5A-CICD-Pipeline-Saheba) | CI/CD implementation featuring automated testing, security scanning, blue-green deployment, and rollback strategies. | GitHub Actions, Docker, Java, Maven, PostgreSQL, Nginx |
+| [NovaPay CI/CD Pipeline](https://github.com/Saheba-Bagwan/DOC5A-CICD-Pipeline-Saheba) | CI/CD pipeline featuring automated testing, security scanning, blue-green deployment, and rollback strategies. | GitHub Actions, Docker, Java, Maven, PostgreSQL, Nginx |
 | [Dockerized Task Management API](https://github.com/Saheba-Bagwan/dockerized-task-management-api) | Containerized Spring Boot REST API with PostgreSQL, Docker Compose, persistent storage, and health checks. | Java, Spring Boot, Docker, PostgreSQL |
 | [CloudDeploy AWS](https://github.com/Saheba-Bagwan/clouddeploy-aws) | AWS-based application deployment and infrastructure management. | AWS, EC2, Docker, Python, CloudWatch |
 | [Linux Monitoring Dashboard](https://github.com/Saheba-Bagwan/linux-monitoring-dashboard) | Linux system health monitoring for CPU, memory, and disk utilization. | Linux, Bash, Python |
@@ -65,18 +79,18 @@ My goal is to develop reliable, scalable, secure, and automated infrastructure w
 
 ---
 
-## 🛠️ My Tech Stack
+## 💻 Tech Stack
 
-### ☁️ Cloud & Cloud Platforms
+### ☁️ Cloud & Infrastructure
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure&perline=15" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform,ansible&perline=15" />
 </p>
 
-### 🚀 DevOps, CI/CD & Infrastructure
+### 🚀 DevOps & CI/CD
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,jenkins,githubactions,nginx&perline=15" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,gitlab,nginx&perline=15" />
 </p>
 
 ### 🐧 Operating Systems & Scripting
@@ -85,28 +99,28 @@ My goal is to develop reliable, scalable, secure, and automated infrastructure w
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,python&perline=15" />
 </p>
 
-### 💻 Programming & Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,spring,javascript,html,css,nodejs&perline=15" />
-</p>
-
 ### 📊 Monitoring & Observability
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=prometheus,grafana&perline=15" />
 </p>
 
+### 💻 Programming & Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,spring,js,nodejs,html,css&perline=15" />
+</p>
+
 ### 🗄️ Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&perline=15" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&perline=15" />
 </p>
 
-### 🔧 Developer Tools & Security
+### 🔧 Developer Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,gitlab&perline=15" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&perline=15" />
 </p>
 
 ---
@@ -114,12 +128,24 @@ My goal is to develop reliable, scalable, secure, and automated infrastructure w
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Saheba-Bagwan&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Saheba-Bagwan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saheba-Bagwan&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Saheba-Bagwan&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📅 GitHub Contribution Activity
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2ea44f/Saheba-Bagwan" width="100%" alt="GitHub Contribution Calendar" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saheba-Bagwan&bg_color=0d1117&color=2ea44f&line=2ea44f&point=ffffff&area=true&hide_border=true&theme=github-compact" width="100%" alt="GitHub Contribution Activity Graph" />
 </p>
 
 ---

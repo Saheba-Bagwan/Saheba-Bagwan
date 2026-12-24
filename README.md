@@ -138,14 +138,18 @@ I enjoy building practical projects that demonstrate real-world engineering conc
 
 ---
 
-## 📅 GitHub Contribution Activity
+## 📈 GitHub Contribution Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/2ea44f/Saheba-Bagwan" width="100%" alt="GitHub Contribution Calendar" />
+  <img src="https://ghchart.rshah.org/2ea44f/Saheba-Bagwan" width="100%" alt="Saheba's GitHub Contribution Calendar" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saheba-Bagwan&bg_color=0d1117&color=2ea44f&line=2ea44f&point=ffffff&area=true&hide_border=true&theme=github-compact" width="100%" alt="GitHub Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saheba-Bagwan&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&area_color=00ff9c&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity Graph" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Consistency-Commit%20%7C%20Build%20%7C%20Improve-2ea44f?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ---

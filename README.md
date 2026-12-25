@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Saheba Bagwan</h1>
 
-<h3 align="center">Cloud & DevOps Engineer | AWS | Linux | Docker | CI/CD | Automation</h3>
+<h3 align="center">Junior Cloud & DevOps Engineer | AWS | Linux | Docker | CI/CD | Python</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/saheba-bagwan-36b1b22a9/">
@@ -9,102 +9,105 @@
   <a href="mailto:saheba.bagwan68@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="https://github.com/Saheba-Bagwan">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Saheba-Bagwan&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile Views">
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm an Information Technology Engineering graduate passionate about **Cloud Computing, DevOps Engineering, Infrastructure Automation, and Linux Administration.**
+I'm an Information Technology Engineering graduate focused on Cloud Computing, DevOps Engineering, Infrastructure Automation, and Linux Administration.
 
-I enjoy building practical projects that demonstrate real-world engineering concepts, including cloud infrastructure, containerization, CI/CD automation, application deployment, and system monitoring.
+I enjoy building practical projects that demonstrate real-world engineering workflows, from containerizing applications and automating CI/CD pipelines to deploying applications and monitoring infrastructure.
 
-- ☁️ Working with AWS cloud infrastructure and services.
+- ☁️ Working with AWS cloud infrastructure.
 - 🐧 Linux administration, Bash scripting, and troubleshooting.
-- 🐳 Containerizing applications using Docker and Docker Compose.
-- 🚀 Developing automated CI/CD pipelines using GitHub Actions.
-- 🔐 Exploring security scanning and DevSecOps practices.
-- 📊 Working with monitoring and observability tools.
-- ⚙️ Building infrastructure automation solutions.
+- 🐳 Docker, Docker Compose, and containerization.
+- 🚀 CI/CD automation using GitHub Actions.
+- 🔐 Container security scanning with Trivy.
+- 🐍 Python scripting and automation.
+- 📊 Infrastructure monitoring and observability fundamentals.
 
 ---
 
-## 🧰 My Toolbox
+## 🧰 Technical Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws" title="Amazon Web Services" alt="AWS" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=gcp" title="Google Cloud Platform" alt="GCP" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=azure" title="Microsoft Azure" alt="Azure" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=docker" title="Docker" alt="Docker" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=kubernetes" title="Kubernetes" alt="Kubernetes" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=terraform" title="Terraform" alt="Terraform" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=linux" title="Linux" alt="Linux" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=ubuntu" title="Ubuntu" alt="Ubuntu" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=bash" title="Bash" alt="Bash" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=windows" title="Windows" alt="Windows" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=powershell" title="PowerShell" alt="PowerShell" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=python" title="Python" alt="Python" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=java" title="Java" alt="Java" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=spring" title="Spring Boot" alt="Spring Boot" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=nginx" title="Nginx" alt="Nginx" width="48" height="48">
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=github" title="GitHub" alt="GitHub" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=git" title="Git" alt="Git" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=githubactions" title="GitHub Actions" alt="GitHub Actions" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=jenkins" title="Jenkins" alt="Jenkins" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=ansible" title="Ansible" alt="Ansible" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=prometheus" title="Prometheus" alt="Prometheus" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=grafana" title="Grafana" alt="Grafana" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=gitlab" title="GitLab" alt="GitLab" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=mysql" title="MySQL" alt="MySQL" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=mongodb" title="MongoDB" alt="MongoDB" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=redis" title="Redis" alt="Redis" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=sqlite" title="SQLite" alt="SQLite" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=postman" title="Postman" alt="Postman" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=vscode" title="Visual Studio Code" alt="VS Code" width="48" height="48">
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html" title="HTML5" alt="HTML5" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=css" title="CSS3" alt="CSS3" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=js" title="JavaScript" alt="JavaScript" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=nodejs" title="Node.js" alt="Node.js" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=flask" title="Flask" alt="Flask" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=react" title="React" alt="React" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=figma" title="Figma" alt="Figma" width="48" height="48">
-  <img src="https://skillicons.dev/icons?i=notion" title="Notion" alt="Notion" width="48" height="48">
-</p>
+| Category | Technologies |
+|---|---|
+| Cloud | AWS, EC2, IAM, S3, CloudWatch |
+| Operating Systems | Linux, Ubuntu |
+| Containers | Docker, Docker Compose |
+| CI/CD | GitHub Actions, Jenkins (learning) |
+| Infrastructure & Automation | Bash, Python, Git |
+| Programming | Java, Python, JavaScript |
+| Backend | Spring Boot, REST APIs |
+| Database | PostgreSQL, MySQL |
+| Web & Proxy | Nginx |
+| Security | Trivy, container vulnerability scanning |
+| Tools | GitHub, Maven, VS Code, Postman |
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| [DevTrack – Full Stack CI/CD](https://github.com/Saheba-Bagwan/devtrack-fullstack-cicd) | Full-stack application with Docker containerization and automated CI/CD workflows. | Docker, GitHub Actions, Java, JavaScript, Nginx |
-| [NovaPay CI/CD Pipeline](https://github.com/Saheba-Bagwan/DOC5A-CICD-Pipeline-Saheba) | CI/CD pipeline featuring automated testing, security scanning, deployment strategies, and rollback practices. | GitHub Actions, Docker, Java, Maven, PostgreSQL, Nginx |
-| [Dockerized Task Management API](https://github.com/Saheba-Bagwan/dockerized-task-management-api) | Containerized Spring Boot REST API with PostgreSQL, Docker Compose, persistent storage, and health checks. | Java, Spring Boot, Docker, PostgreSQL |
-| [CloudDeploy AWS](https://github.com/Saheba-Bagwan/clouddeploy-aws) | AWS-based application deployment and infrastructure management. | AWS, EC2, Docker, Python, CloudWatch |
-| [Linux Monitoring Dashboard](https://github.com/Saheba-Bagwan/linux-monitoring-dashboard) | Linux system health monitoring for CPU, memory, and disk utilization. | Linux, Bash, Python |
-| [AWS EC2 Nginx Web App](https://github.com/Saheba-Bagwan/aws-ec2-nginx-web-app) | Web application deployment on AWS EC2 using Nginx and Linux. | AWS EC2, Nginx, Linux |
+### 1. DevTrack – Full-Stack CI/CD Platform
+[View Repository](https://github.com/Saheba-Bagwan/devtrack-fullstack-cicd)
+
+- Built a full-stack task management application using React and Spring Boot.
+- Integrated PostgreSQL using Docker Compose.
+- Automated backend tests and frontend lint/build checks with GitHub Actions.
+- Built and scanned Docker images using Trivy.
+- Published container images to GitHub Container Registry (GHCR).
+
+**Technologies:** React, Java 21, Spring Boot, PostgreSQL, Docker, GitHub Actions, Trivy, Nginx.
+
+### 2. NovaPay – CI/CD Pipeline
+[View Repository](https://github.com/Saheba-Bagwan/DOC5A-CICD-Pipeline-Saheba)
+
+- Developed a CI/CD pipeline for a fintech application scenario.
+- Worked on automated build, testing, and deployment workflows.
+- Documented deployment strategies and rollback practices.
+
+**Technologies:** GitHub Actions, Docker, Java, Maven, PostgreSQL, Nginx.
+
+### 3. Dockerized Task Management API
+[View Repository](https://github.com/Saheba-Bagwan/dockerized-task-management-api)
+
+- Containerized a Spring Boot REST API.
+- Configured PostgreSQL with Docker Compose.
+- Implemented persistent storage and container health checks.
+- Optimized the Docker image using multi-stage builds.
+
+**Technologies:** Java 21, Spring Boot, PostgreSQL, Docker, Docker Compose.
+
+### 4. Linux Monitoring Dashboard
+[View Repository](https://github.com/Saheba-Bagwan/linux-monitoring-dashboard)
+
+- Developed a dashboard for monitoring Linux system resources.
+- Collected CPU, memory, and disk utilization metrics.
+
+**Technologies:** Linux, Python, Flask, Bash, Docker.
+
+### 5. CloudDeploy AWS
+[View Repository](https://github.com/Saheba-Bagwan/clouddeploy-aws)
+
+- Worked on application build and containerization automation.
+- Explored AWS-based deployment and monitoring workflows.
+
+**Technologies:** AWS, Python, Flask, Docker, GitHub Actions.
+
+### 6. AWS EC2 Nginx Web Application
+[View Repository](https://github.com/Saheba-Bagwan/aws-ec2-nginx-web-app)
+
+- Deployed a static website on AWS EC2.
+- Configured Ubuntu and Nginx for web hosting.
+
+**Technologies:** AWS EC2, Ubuntu, Linux, Nginx.
 
 ---
 
-## 💼 Professional Experience
+## 💼 Project-Based Experience
 
-**DevOps / Cloud Engineering – Project-Based Experience**
-
-**ZeTheta Algorithms Private Limited**
+**DevOps / Cloud Engineering – ZeTheta Algorithms Private Limited**
 
 - CI/CD pipeline development and automation.
 - Application containerization and deployment workflows.
@@ -117,7 +120,7 @@ I enjoy building practical projects that demonstrate real-world engineering conc
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Saheba-Bagwan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Saheba-Bagwan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saheba-Bagwan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
 </p>
 
@@ -127,11 +130,11 @@ I enjoy building practical projects that demonstrate real-world engineering conc
 
 ---
 
-## 🤝 Let's Connect!
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/saheba-bagwan-36b1b22a9/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let%27s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:saheba.bagwan68@gmail.com">
     <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
@@ -140,5 +143,4 @@ I enjoy building practical projects that demonstrate real-world engineering conc
 
 <h3 align="center">Building. Automating. Deploying. Improving. 🚀</h3>
 
-<p align="center">
-  <i>Learning today. Engineering tomorrow.</i>
+<p align="center"><i>Learning today. Engineering tomorrow.</i></p>

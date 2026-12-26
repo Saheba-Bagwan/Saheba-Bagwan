@@ -27,15 +27,68 @@ I enjoy building practical projects that demonstrate real-world engineering work
 - 🐍 Python scripting and automation.
 - 📊 Infrastructure monitoring and observability fundamentals.
 
----
+## 🧰 My Toolbox
 
-## 🧰 Tech Stack
+<p align="center">
+  <a href="https://skillicons.dev" title="Amazon Web Services">
+    <img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="Linux">
+    <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="Ubuntu">
+    <img src="https://skillicons.dev/icons?i=ubuntu" alt="Ubuntu" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="Docker">
+    <img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="GitHub Actions">
+    <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="Python">
+    <img src="https://skillicons.dev/icons?i=python" alt="Python" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="Bash">
+    <img src="https://skillicons.dev/icons?i=bash" alt="Bash" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="Git">
+    <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="GitHub">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="Java">
+    <img src="https://skillicons.dev/icons?i=java" alt="Java" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="Spring Boot">
+    <img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="JavaScript">
+    <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="React">
+    <img src="https://skillicons.dev/icons?i=react" alt="React" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="PostgreSQL">
+    <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="MySQL">
+    <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="Nginx">
+    <img src="https://skillicons.dev/icons?i=nginx" alt="Nginx" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="Maven">
+    <img src="https://skillicons.dev/icons?i=maven" alt="Maven" width="48">
+  </a>
+  <a href="https://skillicons.dev" title="VS Code">
+    <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="48">
+  </a>
+</p>
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" title="Amazon Web Services" alt="AWS" height="48">   \<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" title="Linux" alt="Linux" height="48">   \<img src="[https://skillicons.dev/icons?i=ubuntu](https://skillicons.dev/icons?i=ubuntu)" title="Ubuntu" alt="Ubuntu" height="48">   \<img src="[https://skillicons.dev/icons?i=docker](https://skillicons.dev/icons?i=docker)" title="Docker" alt="Docker" height="48">   \<img src="[https://skillicons.dev/icons?i=githubactions](https://skillicons.dev/icons?i=githubactions)" title="GitHub Actions" alt="GitHub Actions" height="48">   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" title="Python" alt="Python" height="48">   \<img src="[https://skillicons.dev/icons?i=bash](https://skillicons.dev/icons?i=bash)" title="Bash" alt="Bash" height="48">   \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" title="Git" alt="Git" height="48">   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" title="GitHub" alt="GitHub" height="48">   \<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" title="Java" alt="Java" height="48">   \<img src="[https://skillicons.dev/icons?i=spring](https://skillicons.dev/icons?i=spring)" title="Spring Boot" alt="Spring Boot" height="48">   \<img src="[https://skillicons.dev/icons?i=javascript](https://skillicons.dev/icons?i=javascript)" title="JavaScript" alt="JavaScript" height="48">   \<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" title="React" alt="React" height="48">   \<img src="[https://skillicons.dev/icons?i=postgres](https://skillicons.dev/icons?i=postgres)" title="PostgreSQL" alt="PostgreSQL" height="48">   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" title="MySQL" alt="MySQL" height="48">   \<img src="[https://skillicons.dev/icons?i=nginx](https://skillicons.dev/icons?i=nginx)" title="Nginx" alt="Nginx" height="48">   \<img src="[https://skillicons.dev/icons?i=maven](https://skillicons.dev/icons?i=maven)" title="Apache Maven" alt="Maven" height="48">   \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" title="Visual Studio Code" alt="VS Code" height="48"> \</p>
-
-\<p align="center">   \<b>Additional Tools:\</b> Trivy | Postman | Docker Compose | Jenkins (Learning) \</p>
-
----
+<p align="center">
+  <b>Additional Tools:</b> Trivy • Postman • Docker Compose • Jenkins (Learning)
+</p>
 
 ## 🚀 Featured Projects
 

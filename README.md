@@ -27,74 +27,21 @@ I enjoy building practical projects that demonstrate real-world engineering work
 - 🐍 Python scripting and automation.
 - 📊 Infrastructure monitoring and observability fundamentals.
 
-## 🧰 My Toolbox
+---
 
-<p align="center">
-  <a href="https://skillicons.dev" title="Amazon Web Services">
-    <img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="Linux">
-    <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="Ubuntu">
-    <img src="https://skillicons.dev/icons?i=ubuntu" alt="Ubuntu" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="Docker">
-    <img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="GitHub Actions">
-    <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="Python">
-    <img src="https://skillicons.dev/icons?i=python" alt="Python" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="Bash">
-    <img src="https://skillicons.dev/icons?i=bash" alt="Bash" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="Git">
-    <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="GitHub">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="Java">
-    <img src="https://skillicons.dev/icons?i=java" alt="Java" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="Spring Boot">
-    <img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="JavaScript">
-    <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="React">
-    <img src="https://skillicons.dev/icons?i=react" alt="React" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="PostgreSQL">
-    <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="MySQL">
-    <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="Nginx">
-    <img src="https://skillicons.dev/icons?i=nginx" alt="Nginx" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="Maven">
-    <img src="https://skillicons.dev/icons?i=maven" alt="Maven" width="48">
-  </a>
-  <a href="https://skillicons.dev" title="VS Code">
-    <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="48">
-  </a>
-</p>
+## 🧰 Tech Stack
 
-<p align="center">
-  <b>Additional Tools:</b> Trivy • Postman • Docker Compose • Jenkins (Learning)
-</p>
+\<p align="center">   \<a href="[https://aws.amazon.com/](https://aws.amazon.com/)" title="Amazon Web Services">\<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" alt="AWS" width="48">\</a>   \<a href="[https://www.linux.org/](https://www.linux.org/)" title="Linux">\<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" alt="Linux" width="48">\</a>   \<a href="[https://ubuntu.com/](https://ubuntu.com/)" title="Ubuntu">\<img src="[https://skillicons.dev/icons?i=ubuntu](https://skillicons.dev/icons?i=ubuntu)" alt="Ubuntu" width="48">\</a>   \<a href="[https://www.docker.com/](https://www.docker.com/)" title="Docker">\<img src="[https://skillicons.dev/icons?i=docker](https://skillicons.dev/icons?i=docker)" alt="Docker" width="48">\</a>   \<a href="[https://github.com/features/actions](https://github.com/features/actions)" title="GitHub Actions">\<img src="[https://skillicons.dev/icons?i=githubactions](https://skillicons.dev/icons?i=githubactions)" alt="GitHub Actions" width="48">\</a>   \<a href="[https://www.python.org/](https://www.python.org/)" title="Python">\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" alt="Python" width="48">\</a>   \<a href="[https://www.gnu.org/software/bash/](https://www.gnu.org/software/bash/)" title="Bash">\<img src="[https://skillicons.dev/icons?i=bash](https://skillicons.dev/icons?i=bash)" alt="Bash" width="48">\</a>   \<a href="[https://git-scm.com/](https://git-scm.com/)" title="Git">\<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" alt="Git" width="48">\</a>   \<a href="[https://github.com/](https://github.com/)" title="GitHub">\<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" alt="GitHub" width="48">\</a>   \<a href="[https://www.java.com/](https://www.java.com/)" title="Java">\<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" alt="Java" width="48">\</a>   \<a href="[https://spring.io/projects/spring-boot](https://spring.io/projects/spring-boot)" title="Spring Boot">\<img src="[https://skillicons.dev/icons?i=spring](https://skillicons.dev/icons?i=spring)" alt="Spring Boot" width="48">\</a>   \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)" title="JavaScript">\<img src="[https://skillicons.dev/icons?i=javascript](https://skillicons.dev/icons?i=javascript)" alt="JavaScript" width="48">\</a>   \<a href="[https://react.dev/](https://react.dev/)" title="React">\<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" alt="React" width="48">\</a>   \<a href="[https://www.postgresql.org/](https://www.postgresql.org/)" title="PostgreSQL">\<img src="[https://skillicons.dev/icons?i=postgres](https://skillicons.dev/icons?i=postgres)" alt="PostgreSQL" width="48">\</a>   \<a href="[https://www.mysql.com/](https://www.mysql.com/)" title="MySQL">\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" alt="MySQL" width="48">\</a>   \<a href="[https://nginx.org/](https://nginx.org/)" title="Nginx">\<img src="[https://skillicons.dev/icons?i=nginx](https://skillicons.dev/icons?i=nginx)" alt="Nginx" width="48">\</a>   \<a href="[https://maven.apache.org/](https://maven.apache.org/)" title="Apache Maven">\<img src="[https://skillicons.dev/icons?i=maven](https://skillicons.dev/icons?i=maven)" alt="Maven" width="48">\</a>   \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)" title="Visual Studio Code">\<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" alt="VS Code" width="48">\</a> \</p>
+
+\<p align="center">   \<b>Additional Tools:\</b> Trivy • Postman • Docker Compose • Jenkins (Learning) \</p>
+
+---
 
 ## 🚀 Featured Projects
 
 ### 1. DevTrack – Full-Stack CI/CD Platform
 
-[View Repository](https://github.com/Saheba-Bagwan/devtrack-fullstack-cicd)
+\<a href="[https://github.com/Saheba-Bagwan/devtrack-fullstack-cicd](https://github.com/Saheba-Bagwan/devtrack-fullstack-cicd)">View Repository\</a>
 
 - Built a full-stack task management application using React and Spring Boot.
 - Integrated PostgreSQL using Docker Compose.
@@ -106,7 +53,7 @@ I enjoy building practical projects that demonstrate real-world engineering work
 
 ### 2. NovaPay – CI/CD Pipeline
 
-[View Repository](https://github.com/Saheba-Bagwan/DOC5A-CICD-Pipeline-Saheba)
+\<a href="[https://github.com/Saheba-Bagwan/DOC5A-CICD-Pipeline-Saheba](https://github.com/Saheba-Bagwan/DOC5A-CICD-Pipeline-Saheba)">View Repository\</a>
 
 - Developed a CI/CD pipeline for a fintech application scenario.
 - Worked on automated build, testing, and deployment workflows.
@@ -116,7 +63,7 @@ I enjoy building practical projects that demonstrate real-world engineering work
 
 ### 3. Dockerized Task Management API
 
-[View Repository](https://github.com/Saheba-Bagwan/dockerized-task-management-api)
+\<a href="[https://github.com/Saheba-Bagwan/dockerized-task-management-api](https://github.com/Saheba-Bagwan/dockerized-task-management-api)">View Repository\</a>
 
 - Containerized a Spring Boot REST API.
 - Configured PostgreSQL with Docker Compose.
@@ -127,7 +74,7 @@ I enjoy building practical projects that demonstrate real-world engineering work
 
 ### 4. Linux Monitoring Dashboard
 
-[View Repository](https://github.com/Saheba-Bagwan/linux-monitoring-dashboard)
+\<a href="[https://github.com/Saheba-Bagwan/linux-monitoring-dashboard](https://github.com/Saheba-Bagwan/linux-monitoring-dashboard)">View Repository\</a>
 
 - Developed a dashboard for monitoring Linux system resources.
 - Collected CPU, memory, and disk utilization metrics.
@@ -136,7 +83,7 @@ I enjoy building practical projects that demonstrate real-world engineering work
 
 ### 5. CloudDeploy AWS
 
-[View Repository](https://github.com/Saheba-Bagwan/clouddeploy-aws)
+\<a href="[https://github.com/Saheba-Bagwan/clouddeploy-aws](https://github.com/Saheba-Bagwan/clouddeploy-aws)">View Repository\</a>
 
 - Worked on application build and containerization automation.
 - Explored AWS-based deployment and monitoring workflows.
@@ -145,7 +92,7 @@ I enjoy building practical projects that demonstrate real-world engineering work
 
 ### 6. AWS EC2 Nginx Web Application
 
-[View Repository](https://github.com/Saheba-Bagwan/aws-ec2-nginx-web-app)
+\<a href="[https://github.com/Saheba-Bagwan/aws-ec2-nginx-web-app](https://github.com/Saheba-Bagwan/aws-ec2-nginx-web-app)">View Repository\</a>
 
 - Deployed a static website on AWS EC2.
 - Configured Ubuntu and Nginx for web hosting.
